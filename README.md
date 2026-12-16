@@ -9,7 +9,7 @@ Dois padrões foram investigados:
 1. **Um contato tentando vários documentos** em tentativas sucessivas.
 2. **Vários estabelecimentos no mesmo local físico**, com nomes e documentos distintos.
 
-O trabalho foi uma análise exploratória em SQL e Python, **sem modelos de ML/IA**. As evidências foram encaminhadas ao responsável pela plataforma, que mantém o monitoramento e os bloqueios. Com as áreas de UX, Produto e Desenvolvimento, propôs-se uma checagem no início da jornada.
+O trabalho foi uma análise exploratória em SQL e Python.. As evidências foram encaminhadas ao responsável pela plataforma, que mantém o monitoramento e os bloqueios. Com as áreas de UX, Produto e Desenvolvimento, propôs-se uma checagem no início da jornada.
 
 ## Linha de raciocínio
 1. Separar sessões de usuários únicos pelo identificador de contato.
