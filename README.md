@@ -1,5 +1,7 @@
 # Investigação de padrões suspeitos no cadastro de estabelecimentos
 
+**Ferramentas:** ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=white)
+
 Material de apoio do case publicado no meu portfólio. **Tudo aqui é ilustrativo**: nomes de tabelas, colunas e dados são fictícios e gerados por script. Não há dados, documentos, sistemas ou regras de nenhum cliente. Os exemplos mostram a linha de raciocínio, não o código original.
 
 ## Contexto
